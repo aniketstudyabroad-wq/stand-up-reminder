@@ -1,0 +1,6 @@
+{
+  "name": "Stand Up Reminder",
+  "description": "A desktop stand-up reminder app with customizable intervals, hourly breaks, system notifications, and pleasant sound alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

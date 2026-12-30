@@ -1,0 +1,60 @@
+import { StretchTip } from '../types';
+
+export const STRETCH_TIPS: StretchTip[] = [
+  {
+    id: 'chest-opener',
+    title: 'Standing Chest & Shoulder Opener',
+    durationSec: 45,
+    category: 'Neck & Shoulders',
+    instruction: 'Stand tall. Interlace your fingers behind your lower back, gently pull your shoulders down and back, and lift your chest upward while taking 3 deep breaths.',
+    benefit: 'Reverses rounded desk posture and relieves upper back tension.',
+  },
+  {
+    id: 'spinal-twist',
+    title: 'Standing Spinal Twist',
+    durationSec: 45,
+    category: 'Spine & Back',
+    instruction: 'Stand with feet hip-width apart. Place right hand on left hip, gently twist your torso to the left and look over your left shoulder. Hold for 15s, then switch sides.',
+    benefit: 'Mobilizes the thoracic spine and relieves stiffness from prolonged sitting.',
+  },
+  {
+    id: 'quad-stretch',
+    title: 'Standing Quad & Hip Flexor Stretch',
+    durationSec: 60,
+    category: 'Legs & Hips',
+    instruction: 'Stand on one leg (hold your desk for balance if needed). Bend your other knee and grasp your ankle behind you, gently pulling heel towards glute. Hold 20s each side.',
+    benefit: 'Opens tight hip flexors compressed by prolonged sitting.',
+  },
+  {
+    id: 'overhead-reach',
+    title: 'Full Body Sky Reach & Side Bend',
+    durationSec: 45,
+    category: 'Full Body',
+    instruction: 'Stand tall with feet grounded. Inhale, reach both arms straight up toward the ceiling, interlace fingers, and gently lean to the left, then to the right.',
+    benefit: 'Decompresses the spine, stretches the ribcage, and improves circulation.',
+  },
+  {
+    id: 'calf-heel-raise',
+    title: 'Calf Pumps & Marching in Place',
+    durationSec: 60,
+    category: 'Legs & Hips',
+    instruction: 'Rise up high onto your tiptoes for 15 reps, then march briskly in place for 30 seconds with high knees.',
+    benefit: 'Pumps pooled blood back up from lower extremities to energize your body.',
+  },
+  {
+    id: 'neck-rolls',
+    title: 'Gentle Neck & Trapezius Release',
+    durationSec: 40,
+    category: 'Neck & Shoulders',
+    instruction: 'Drop your right ear slowly toward your right shoulder. Gently rest your right hand on your head (no pulling). Hold for 15s, then gently switch sides.',
+    benefit: 'Releases neck tension from staring at screens.',
+  },
+  {
+    id: 'forward-fold',
+    title: 'Soft-Knee Ragdoll Fold',
+    durationSec: 45,
+    category: 'Spine & Back',
+    instruction: 'Stand with feet shoulder-width apart. Bend knees generously and fold forward from your hips, letting your head and arms hang loosely toward the floor.',
+    benefit: 'Stretches the hamstrings and decompresses the lower back.',
+  },
+];
